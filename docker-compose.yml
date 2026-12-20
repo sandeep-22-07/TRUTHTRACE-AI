@@ -1,0 +1,20 @@
+services:
+  truthtrace:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - DB_DRIVER=sqlite
+      - SQLITE_PATH=/app/data/truthtrace.sqlite
+      - UPLOAD_DIR=/app/data/uploads
+      - REPORT_DIR=/app/data/reports
+      - DEV_SHOW_RESET_TOKEN=false
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+    volumes:
+      - truthtrace_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  truthtrace_data:

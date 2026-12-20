@@ -1,0 +1,6 @@
+{
+  "name": "TRUTHTRACE AI",
+  "description": "Beyond Contradictions. Into Evidence. An explainable AI-powered cross-statement fact-checking and evidence intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
